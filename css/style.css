@@ -1,0 +1,25 @@
+/* Styling Tambahan / Custom CSS */
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    .ticket-card, .ticket-card * {
+        visibility: visible;
+    }
+
+    .ticket-card {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        border: none !important;
+        box-shadow: none !important;
+        background: #fff !important;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+}
